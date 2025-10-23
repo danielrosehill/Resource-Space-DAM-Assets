@@ -1,0 +1,18 @@
+DALL-E 3
+DALL-E 2
+Midjourney v6.1
+Midjourney v6
+Midjourney v5.2
+Stable Diffusion XL
+Stable Diffusion 3.5
+Stable Diffusion 3
+Flux.1 Pro
+Flux.1 Dev
+Flux.1 Schnell
+Adobe Firefly 3
+Adobe Firefly 2
+Ideogram 2.0
+Ideogram 1.0
+Leonardo AI
+ComfyUI
+Automatic1111
